@@ -1,4 +1,18 @@
+# Node.js
 node_modules/
 .env
+.env.*
+!.env.example
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+override.tf
+override.tf.json
+
+# OS & logs
 .DS_Store
 *.log

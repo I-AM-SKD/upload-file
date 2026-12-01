@@ -1,0 +1,8 @@
+app/node_modules
+app/.env
+node_modules
+.env
+.git
+.gitignore
+*.log
+.DS_Store

@@ -1,0 +1,12 @@
+services:
+  upload-file:
+    build: .
+    container_name: file-drop
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - UPLOAD_DIR=/app/uploads
+    volumes:
+      - ${HOST_UPLOAD_DIR:-/opt/downloaded-file}:/app/uploads
+    restart: unless-stopped
